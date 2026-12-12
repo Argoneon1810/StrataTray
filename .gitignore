@@ -1,0 +1,5 @@
+*.exe
+__pycache__/
+# Fetched by tools/build/fetch.ps1 from the source in each LOCK.json; only the lock files are kept in git.
+/third_party/*/*
+!/third_party/*/LOCK.json
